@@ -69,14 +69,6 @@ LAST_DATE = (daily.index[-1] + pd.Timedelta(days=1)).date()  # one day beyond th
 # ---------------------------------------------------------------- header
 st.title("📊 AI for Operations")
 st.caption("Two recurrent neural networks (PyTorch), each turned into an operational decision.")
-st.markdown("""
-| | Support ticket router | Energy demand planner |
-|---|---|---|
-| **Model** | BiLSTM + fine-tuned GloVe embeddings | 2-layer stacked LSTM + calendar features |
-| **Data** | Banking77: 13,083 banking queries, 77 intents | PJM East daily demand, 2002–2018 |
-| **Test result** | macro F1 0.900 · team routing accuracy 96.5% | MAPE 4.4% · RMSE 23% below persistence |
-| **Decision** | auto-route ~90% of tickets at 98% team accuracy; fast-track fraud | plan capacity above forecast with a newsvendor margin |
-""")
 
 tab1, tab2 = st.tabs(["🎫 Support ticket router", "⚡ Energy demand planner"])
 
