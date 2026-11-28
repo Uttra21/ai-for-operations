@@ -5,7 +5,7 @@ Two deep-learning projects in PyTorch, each taken from model to business decisio
 1. **Customer Support Intent Classifier.** A BiLSTM routes banking support messages to the right team, auto-routes confident predictions and fast-tracks likely fraud cases.
 2. **Energy Demand Forecaster.** A stacked LSTM forecasts next-day electricity demand, and a newsvendor rule turns the forecast into a capacity plan under asymmetric costs.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** https://ai-for-operations.streamlit.app/
 
 Both projects compare against strong baselines, report the mean ± standard deviation over 3 random seeds, select models on validation data only, and evaluate once on a held-out test set.
 
